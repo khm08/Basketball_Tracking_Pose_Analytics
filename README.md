@@ -57,10 +57,39 @@ tracking-feed loader and the rest of the notebook is unchanged.
 
 | File                                          | Size     | Purpose                                                                 |
 |-----------------------------------------------|---------:|-------------------------------------------------------------------------|
+| `index.html`                                  | —        | **The Hoop Scientist** website — landing page (links to all work below) |
 | `Basketball_Tracking_Pose_Analytics.ipynb`    | ~130 KB  | Source notebook (182 cells) — editable, re-runnable, Jupyter-ready     |
 | `Basketball_Tracking_Pose_Analytics.html`     | ~2.1 MB  | Fully-executed HTML render of the notebook with all plots and tables   |
 | `Basketball_Analytics_Dashboard.html`         | ~1.1 MB  | Interactive 2026 playoff dashboard (6 tabs, filters, drill-downs)      |
 | `README.md`                                   | —        | This file                                                               |
+
+---
+
+## The Hoop Scientist website
+
+`index.html` is the brand landing page for **The Hoop Scientist** (@thehoopscientist)
+— a single-page, dependency-free site built on the brand system (Navy / Orange /
+Cyan · Anton + Poppins). It presents the brand, the problem ("box scores count,
+they don't explain"), the services, the founder bio, and links straight into the
+interactive dashboard, the full report and the source notebook above.
+
+```
+index.html          ← landing page
+assets/styles.css   ← brand styling
+assets/script.js    ← nav + scroll-reveal
+assets/favicon.svg  ← logo mark
+```
+
+**Run locally:** open `index.html` in any browser, or serve the folder:
+
+```bash
+python3 -m http.server 8000   # then visit http://localhost:8000
+```
+
+**Deploy (GitHub Pages):** in the repo, go to **Settings → Pages**, set the
+source to this branch with the `/ (root)` folder, and the site goes live at
+`https://<user>.github.io/<repo>/`. A `.nojekyll` file is included so the
+`assets/` folder is served as-is.
 
 ---
 

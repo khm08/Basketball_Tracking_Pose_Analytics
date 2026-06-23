@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Hoop Scientist — Basketball, Decoded</title>
+  <meta name="description" content="The Hoop Scientist turns film, box scores and tracking data into clear, actionable basketball insight — lineup efficiency, shot quality, opponent scouting and win probability. Built to NBA standards. By Kareem Makki." />
+  <meta name="author" content="Kareem Makki — The Hoop Scientist" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="The Hoop Scientist — Basketball, Decoded" />
+  <meta property="og:description" content="Every possession tells a story. I read it in the numbers. Pro-level basketball analytics for teams and players." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts: Anton (display) + Poppins (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="The Hoop Scientist home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="40" height="40">
+          <circle cx="24" cy="24" r="21" fill="none" stroke="var(--orange)" stroke-width="3"/>
+          <path d="M24 3 V45 M3 24 H45 M8 9 C18 20 18 28 8 39 M40 9 C30 20 30 28 40 39"
+                fill="none" stroke="var(--orange)" stroke-width="2.4"/>
+          <circle cx="24" cy="24" r="4.4" fill="var(--cyan)"/>
+          <ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="var(--cyan)" stroke-width="1.6" transform="rotate(35 24 24)" opacity="0.85"/>
+          <ellipse cx="24" cy="24" rx="20" ry="8" fill="none" stroke="var(--cyan)" stroke-width="1.6" transform="rotate(-35 24 24)" opacity="0.85"/>
+        </svg>
+      </span>
+      <span class="brand-type">
+        <span class="brand-l1">THE HOOP</span>
+        <span class="brand-l2">SCIENTIST</span>
+      </span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#method">Method</a>
+      <a href="#about">About</a>
+      <a class="nav-cta" href="#contact">Free breakdown</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="court-lines" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <p class="kicker">BASKETBALL, DECODED</p>
+      <h1 class="hero-title">The box score is<br><span class="accent">lying to your team.</span></h1>
+      <p class="hero-sub">Every possession tells a story. I read it in the numbers — the efficiency,
+        matchups and lineup edges that quietly decide games.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#work">See the analytics</a>
+        <a class="btn btn-ghost" href="#contact">Free game breakdown</a>
+      </div>
+      <p class="hero-meta">Built to NBA standards · Delivered from Beirut · For teams &amp; players worldwide</p>
+    </div>
+  </section>
+
+  <!-- ============ PROOF STRIP ============ -->
+  <section class="proof" aria-label="Project highlights">
+    <div class="proof-item reveal"><span class="proof-num">192</span><span class="proof-label">Players modeled</span></div>
+    <div class="proof-item reveal"><span class="proof-num">0.72</span><span class="proof-label">Shot-model AUC</span></div>
+    <div class="proof-item reveal"><span class="proof-num">4</span><span class="proof-label">Movement archetypes</span></div>
+    <div class="proof-item reveal"><span class="proof-num">±2<span class="unit">pp</span></span><span class="proof-label">Calibration error</span></div>
+    <div class="proof-item reveal"><span class="proof-num">24<span class="unit">h</span></span><span class="proof-label">Game to deck</span></div>
+  </section>
+
+  <!-- ============ THE PROBLEM ============ -->
+  <section class="problem" id="problem">
+    <div class="section-head reveal">
+      <p class="eyebrow">THE PROBLEM</p>
+      <h2>Box scores count.<br>They don't <span class="accent-cyan">explain.</span></h2>
+      <p class="lede">Totals tell you <em>what</em> happened, not <em>why</em>. The decisions that win games
+        live in the possessions underneath — lineups, shot quality, and the turnovers that quietly swing results.</p>
+    </div>
+
+    <div class="case reveal">
+      <p class="case-tag">A REAL EXAMPLE — A LEAD THAT LOOKED SAFE, WASN'T</p>
+      <div class="case-stats">
+        <div class="case-stat"><span class="cs-num">0</span><span class="cs-label">Steals</span></div>
+        <div class="case-stat"><span class="cs-num">0</span><span class="cs-label">Pts off turnovers</span></div>
+        <div class="case-stat"><span class="cs-num">4</span><span class="cs-label">Turnovers</span></div>
+      </div>
+      <div class="iea">
+        <div class="iea-row"><span class="iea-key insight">INSIGHT</span><p>This team won nearly every category — and almost lost.</p></div>
+        <div class="iea-row"><span class="iea-key evidence">EVIDENCE</span><p>Zero steals, zero points off turnovers, four giveaways: the possession margin was quietly negative.</p></div>
+        <div class="iea-row"><span class="iea-key action">ACTION</span><p>The box score never flagged it. The model did — and told us exactly where to intervene.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED WORK ============ -->
+  <section class="work" id="work">
+    <div class="section-head reveal">
+      <p class="eyebrow">FEATURED WORK</p>
+      <h2>Your team, in <span class="accent">data.</span></h2>
+      <p class="lede">A full end-to-end build on the 2026 NBA playoff field — tracking and pose data turned into
+        calibrated shot models, movement archetypes and front-office-ready player metrics.</p>
+    </div>
+
+    <div class="work-grid">
+      <a class="work-card feature reveal" href="Basketball_Analytics_Dashboard.html">
+        <span class="work-pill">INTERACTIVE</span>
+        <h3>2026 Playoff Analytics Dashboard</h3>
+        <p>Six live tabs — leaderboards, player explorer, shot model, movement archetypes, client tables and
+          model validation. Filter by team, position and archetype; drill into any player.</p>
+        <span class="work-go">Open dashboard →</span>
+      </a>
+
+      <a class="work-card reveal" href="Basketball_Tracking_Pose_Analytics.html">
+        <span class="work-pill alt">REPORT</span>
+        <h3>Full Analytics Report</h3>
+        <p>The complete, executed notebook render — every chart, table and model, from feature engineering
+          to isotonic calibration.</p>
+        <span class="work-go">Read the report →</span>
+      </a>
+
+      <a class="work-card reveal" href="Basketball_Tracking_Pose_Analytics.ipynb">
+        <span class="work-pill alt">NOTEBOOK</span>
+        <h3>Source Notebook</h3>
+        <p>182 cells, re-runnable in Jupyter. Leakage-safe GroupKFold splits, gradient-boosted shot model,
+          K-means archetypes — swap the data loader and it runs on real tracking feeds.</p>
+        <span class="work-go">View notebook →</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="section-head reveal">
+      <p class="eyebrow">WHAT I DELIVER</p>
+      <h2>Analytics that <span class="accent-cyan">win games.</span></h2>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc reveal"><span class="svc-dot" style="--c:var(--orange)"></span><h3>Lineup Efficiency</h3><p>Which five-man unit actually outscores — net rating by possession, not by vibes.</p></div>
+      <div class="svc reveal"><span class="svc-dot" style="--c:var(--cyan)"></span><h3>Shot Quality</h3><p>Where your points are leaking, by zone — expected points added per shot.</p></div>
+      <div class="svc reveal"><span class="svc-dot" style="--c:var(--purple)"></span><h3>Opponent Scouting</h3><p>What they run when the game tightens — tendencies, coverages and counters.</p></div>
+      <div class="svc reveal"><span class="svc-dot" style="--c:var(--green)"></span><h3>Win Probability</h3><p>Live drama meter for the broadcast — the number moving is the storyline.</p></div>
+      <div class="svc reveal"><span class="svc-dot" style="--c:var(--red)"></span><h3>Player Archetypes</h3><p>Who actually fits with whom — clustering and comps from the tracking signal.</p></div>
+      <div class="svc reveal"><span class="svc-dot" style="--c:var(--gray)"></span><h3>Scouting Dashboards</h3><p>Your whole season on one screen — for clubs, academies and federations.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ METHOD / ENGINE ============ -->
+  <section class="method" id="method">
+    <div class="section-head reveal">
+      <p class="eyebrow">THE ENGINE</p>
+      <h2>The same stack an NBA<br>analytics department runs.</h2>
+    </div>
+    <div class="pipeline reveal">
+      <div class="pipe-node"><span class="pipe-step">01</span><h3>Ingest</h3><p>Box scores, play-by-play, rosters &amp; history. FIBA LiveStats-ready.</p></div>
+      <span class="pipe-arrow" aria-hidden="true">→</span>
+      <div class="pipe-node"><span class="pipe-step">02</span><h3>Python</h3><p>Automated pipelines, feature engineering, WP · Elo · k-means · kNN.</p></div>
+      <span class="pipe-arrow" aria-hidden="true">→</span>
+      <div class="pipe-node"><span class="pipe-step">03</span><h3>SQL</h3><p>The league's memory — every game and lineup, queryable in seconds.</p></div>
+      <span class="pipe-arrow" aria-hidden="true">→</span>
+      <div class="pipe-node"><span class="pipe-step">04</span><h3>Dashboards</h3><p>Broadcast desks, coaching suites and a public fan hub.</p></div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="about-inner reveal">
+      <p class="eyebrow">WHO I AM</p>
+      <h2>Where basketball meets <span class="accent">data science.</span></h2>
+      <p class="about-body">I'm <strong>Kareem Makki</strong> — a Senior Data Analyst with an MS in Data Science and
+        the founder of The Hoop Scientist. My day job is reading financial markets, where being wrong with numbers
+        costs real money. The Hoop Scientist points that same discipline at the game I love.</p>
+      <p class="about-body">Every possession in a basketball game generates data, and right now almost all of it
+        evaporates the moment the buzzer sounds. I built the system that catches it, decodes it, and turns it into
+        stories — for the broadcast, for the clubs, for the fans. Not opinions. <strong>Receipts.</strong></p>
+      <ul class="about-tags">
+        <li>Senior Data Analyst</li>
+        <li>MS Data Science</li>
+        <li>Python · SQL · scikit-learn</li>
+        <li>Beirut → worldwide</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT / CTA ============ -->
+  <section class="cta" id="contact">
+    <div class="cta-inner reveal">
+      <p class="cta-tag">FREE · NO PITCH</p>
+      <h2>Free game breakdown.</h2>
+      <p class="cta-sub">Lebanese leagues or international — send me one game, and I'll show you what your stats are hiding.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://instagram.com/thehoopscientist" target="_blank" rel="noopener">DM 'DATA' on Instagram</a>
+        <a class="btn btn-ghost" href="mailto:kareemmakki@gmail.com?subject=The%20Hoop%20Scientist%20%E2%80%94%20Game%20breakdown">Email me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="brand-l1">THE HOOP</span>
+      <span class="brand-l2">SCIENTIST</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://instagram.com/thehoopscientist" target="_blank" rel="noopener">@thehoopscientist</a>
+      <a href="mailto:kareemmakki@gmail.com">kareemmakki@gmail.com</a>
+    </div>
+    <p class="footer-fine">© <span id="year"></span> The Hoop Scientist · Kareem Makki · Basketball, decoded.</p>
+  </footer>
+
+  <script src="assets/script.js"></script>
+</body>
+</html>
